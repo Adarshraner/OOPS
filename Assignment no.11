@@ -1,0 +1,22 @@
+
+#include <iostream>
+using namespace std;
+
+template<typename T>
+void swap(T a, T b)
+{
+    T c;
+    c = a;
+    a = b;
+    b = c;
+
+    cout << "after swapping:" << a << " " << b << endl;
+}
+
+int main()
+{
+    swap(20,40);
+    swap(3.5f,4.9f);
+
+    return 0;
+}
