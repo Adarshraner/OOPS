@@ -1,0 +1,40 @@
+
+#include <iostream>
+using namespace std;
+
+class Vehicle
+{
+public:
+    string model;
+    int price;
+
+    void start()
+    {
+        cout << "Vehicle started";
+    }
+};
+
+class Car : public Vehicle
+{
+public:
+    int noofdoors;
+
+    void stop()
+    {
+        cout << "Car stopped";
+    }
+};
+
+int main()
+{
+    Car c1;
+
+    c1.model = "Honda City";
+    c1.price = 1500000;
+    c1.noofdoors = 4;
+
+    c1.start();
+    c1.stop();
+
+    return 0;
+}
