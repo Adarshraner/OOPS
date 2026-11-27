@@ -1,0 +1,57 @@
+
+#include <iostream>
+using namespace std;
+
+class Person
+{
+public:
+    string name;
+    int age;
+
+    void display()
+    {
+        cout << "Person Name: " << name << endl;
+        cout << "Age: " << age << endl;
+    }
+};
+
+class Employee : public Person
+{
+public:
+    int id;
+    int salary;
+
+    void work()
+    {
+        cout << "Employee ID: " << id << endl;
+        cout << "Salary: " << salary << endl;
+    }
+};
+
+class Manager : public Employee
+{
+public:
+    string department;
+
+    void manage()
+    {
+        cout << "Department: " << department << endl;
+    }
+};
+
+int main()
+{
+    Manager m1;
+
+    m1.name = "Adarsh";
+    m1.age = 18;
+    m1.id = 101;
+    m1.salary = 30000;
+    m1.department = "AIML";
+
+    m1.display();
+    m1.work();
+    m1.manage();
+
+    return 0;
+}
